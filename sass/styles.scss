@@ -1,0 +1,20 @@
+// Variables
+@import "variables";
+
+// Fonts
+@import "fonts";
+
+// Bars
+@import "sections";
+
+
+.container {
+    max-width: $containerBig;
+    margin: 0 auto;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}

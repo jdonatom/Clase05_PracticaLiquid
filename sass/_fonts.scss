@@ -1,0 +1,48 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: normal;
+    color: $grayDark;
+    padding: $padding;
+}
+h2 {
+    font-size: 20px;
+    color: $redHeadder;
+    padding: $padding;
+}
+h3 {
+    font-size: 15px;
+    color: $redHeadder;
+    padding: $padding;
+}
+h4 {
+    font-size: 15px;
+    font-style: italic;
+    color: $grayLight;
+    padding: $padding;
+}
+p {
+    font-size: 13px;
+    color: $grayLight;
+    line-height: 1.5;
+}
+.body {
+    padding: $padding;
+}
+.footer {
+    font-size: 13px;
+    color: $redHeadder;
+    text-align: center;
+    padding: 25px 0px;
+}
+
+.info {
+    font-size: 13px;
+}
+
+span {
+    color: $grayLight;
+}
